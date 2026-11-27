@@ -11,7 +11,7 @@ image_limine_x86_64: pre all
 	@./tools/image_limine_x86_64.sh
 
 pre:
-	@./tools/prebuild.sh
+	@./tools/prebuild.sh $(PREBUILDOPTIONS)
 
 all: module kernel
 

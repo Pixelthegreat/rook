@@ -75,7 +75,7 @@ index 000000000..b8db1d368
 +#define TARGET_ROOK 1
 +
 +#undef LIB_SPEC
-+#define LIB_SPEC "-lc -lsp_core"
++#define LIB_SPEC "-lc"
 +
 +#undef STARTFILE_SPEC
 +#define STARTFILE_SPEC "crt0.o%s crti.o%s crtbegin.o%s"
